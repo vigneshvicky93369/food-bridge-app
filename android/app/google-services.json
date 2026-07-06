@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "996911779187",
+    "firebase_url": "https://food-bridge-f71f7-default-rtdb.firebaseio.com",
+    "project_id": "food-bridge-f71f7",
+    "storage_bucket": "food-bridge-f71f7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:996911779187:android:a4c1c5f2ba92c159324906",
+        "android_client_info": {
+          "package_name": "com.example.food_bridge_v3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9VWQfmqYIZbRprw028QcU1ZgnsdoBliA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
